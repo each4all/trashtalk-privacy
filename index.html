@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TrashTalk 개인정보처리방침</title>
+<style>
+body { margin: 0; background: #121830; color: #e9e6dc; font: 16px/1.7 -apple-system, "Noto Sans KR", sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 40px 20px 80px; }
+h1 { font-size: 28px; } h2 { font-size: 19px; margin-top: 36px; color: #ebd9a6; }
+a { color: #ebd9a6; } li { margin: 4px 0; }
+</style>
+</head>
+<body>
+<main>
+<h1>TrashTalk 개인정보처리방침</h1>
+<p>시행일: 2026년 12월 8일</p>
+<p>TrashTalk(이하 "앱")는 늦은 밤 AI 마스터에게 이야기를 털어놓는 앱입니다. 앱은 대화를 폰 안에서만 처리하고 저장하며, 개발자는 서버를 운영하지 않습니다.</p>
+<h2>1. 개발자가 수집하는 정보</h2>
+<p>없습니다. 개발자는 이용자의 대화, 이름, 연락처, 위치, 기기 식별자 등 어떤 정보도 받지 않습니다. 앱에는 회원가입, 광고, 분석 도구가 없습니다.</p>
+<h2>2. 폰 안에만 저장되는 정보</h2>
+<ul>
+<li>마스터와 나눈 대화</li>
+<li>대화를 바탕으로 마스터가 기억하는 내용(손님이 알려 준 이름·상황 같은 사실, 방문 요약)</li>
+<li>만 19세 이상 확인과 안내 확인 여부</li>
+</ul>
+<p>대화와 기억은 SQLCipher로 암호화한 데이터베이스에 저장하고, 암호화 키는 Android 키 저장소로 보호합니다. Android 백업 대상에서 제외되어 클라우드 백업이나 기기 이전으로 옮겨지지 않습니다.</p>
+<h2>3. AI 처리</h2>
+<p>마스터의 답은 폰에 내장된 Google Gemini Nano(Android AICore)가 폰 안에서 만듭니다. 대화 내용은 개발자나 Google의 서버로 보내지지 않습니다. 위험한 상황을 알아차리기 위한 위기 신호 확인도 폰 안에서 합니다.</p>
+<p>AI 모델은 처음 쓸 때 Android 시스템(AICore)이 Google에서 내려받습니다.</p>
+<h2>4. Google ML Kit가 보내는 진단 정보</h2>
+<p>앱은 Gemini Nano를 쓰기 위해 Google ML Kit를 사용합니다. Google에 따르면 ML Kit는 입력과 출력(대화 내용)을 Google 서버로 보내지 않습니다. 다만 기능 개선과 오류 진단을 위해 다음 정보를 HTTPS로 암호화해 Google에 보냅니다.</p>
+<ul>
+<li>기기 정보: 제조사, 모델, OS 버전, AI 가속 하드웨어</li>
+<li>앱 정보: 패키지 이름, 앱 버전</li>
+<li>설치별 식별자(이용자나 기기를 특정하기 위한 것이 아닌 값)</li>
+<li>성능과 사용 정보: 응답 지연 시간, 입력·출력의 크기(내용이 아니라 길이), 기능 설정과 버전, 오류 코드, 설정 언어</li>
+</ul>
+<p>이 정보는 Google이 처리하며 <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>이 적용됩니다. 자세한 내용은 <a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit 데이터 공개</a>를 참고하세요.</p>
+<h2>5. 지우기</h2>
+<ul>
+<li>마스터 보내기: 마스터 목록에서 마스터를 길게 누르면 그 마스터와 나눈 대화와 기억이 지워집니다.</li>
+<li>쓰레기통 비우기: 설정에서 모든 대화, 기억, 암호화 키를 지울 수 있습니다.</li>
+<li>앱을 삭제하면 폰 안의 모든 데이터가 함께 지워집니다.</li>
+</ul>
+<p>개발자는 이용자의 데이터를 갖고 있지 않으므로, 개발자에게 삭제를 요청할 데이터도 없습니다.</p>
+<h2>6. 의견 보내기</h2>
+<p>설정의 "의견 보내기"는 Google Play의 앱 페이지를 엽니다. 거기서 남긴 의견은 Google Play를 통해 개발자에게 전달되며, Google Play의 정책이 적용됩니다.</p>
+<h2>7. 이용 대상</h2>
+<p>앱은 만 19세 이상을 대상으로 합니다. 마스터는 AI이며, 전문 상담이나 치료를 대신하지 않습니다. 많이 힘들 때는 자살예방 상담전화 109(24시간)에, 위급하면 112나 119에 연락하세요.</p>
+<h2>8. 바뀌는 경우</h2>
+<p>이 방침이 바뀌면 이 페이지에 새 시행일과 함께 올립니다.</p>
+<h2>9. 문의</h2>
+<p><a href="https://github.com/each4all/trashtalk-privacy/issues">github.com/each4all/trashtalk-privacy/issues</a>에 남겨 주세요.</p>
+</main>
+</body>
+</html>
